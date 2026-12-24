@@ -1,7 +1,6 @@
 # amiterm downloads
 
 The download page for amiterm, an SSH terminal for AmigaOS 3.x and 4:
-https://nicomen.github.io/amiterm-releases/
+https://nicomen.github.io/amiterm/
 
-`downloads/` holds the release archives. `latest.json` is what the page reads
-to show the latest version. Both are updated when a release is made.
+This repo only redirects to the page above.
