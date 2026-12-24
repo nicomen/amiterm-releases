@@ -1,0 +1,72 @@
+{
+   "date" : "2026-12-24",
+   "files" : [
+      {
+         "name" : "amiterm-0.2.1-os3.lha",
+         "size" : 892052,
+         "system" : "os3"
+      },
+      {
+         "name" : "amiterm-0.2.1-os4.lha",
+         "size" : 960022,
+         "system" : "os4"
+      }
+   ],
+   "history" : [
+      {
+         "changes" : [
+            "New: keepalive messages every 60 seconds, so idle connections are not dropped; KEEPALIVE=n changes the interval, 0 turns them off.",
+            "New: Project > Duplicate tab opens the same connection in a new tab.",
+            "New: Project > Reconnect, or R in a tab whose connection has ended, connects it again.",
+            "New: a double-click selects a word, a third click the line."
+         ],
+         "date" : "2026-12-24",
+         "version" : "0.2.1"
+      },
+      {
+         "changes" : [
+            "New: Project > Make key... makes an Ed25519, ECDSA or RSA key, with an optional passphrase, and puts the public key on the clipboard.",
+            "New: Project > Copy key to server... adds a public key to ~/.ssh/authorized_keys on the server the tab is connected to.",
+            "New: DEBUG shows each second how many rows were redrawn and how long drawing took; tools/termbench.pl measures screen updates.",
+            "New: REPLAY=file plays a recorded session and prints how long decoding and drawing took.",
+            "New: \"Remove from list\" (or the Del key) in the Connect window takes a connection off the recent list.",
+            "Fix: a refused or unanswered connection says so in words, with the port, instead of an error number.",
+            "Fix: output that keeps coming (logs, irssi, a busy shell) no longer freezes the picture for up to a second between redraws.",
+            "Fix: scrolling is much faster: the picture is moved and only the new lines are drawn.",
+            "Fix: redrawing the screen takes about half the time on graphics cards.",
+            "Fix: private keys made on Linux by the tty version are readable by their owner only."
+         ],
+         "date" : "2026-12-24",
+         "version" : "0.2"
+      },
+      {
+         "changes" : [
+            "New: SSH terminal for AmigaOS 3.x (68020 and up) and AmigaOS 4, with xterm emulation and UTF-8, for Roadshow or AmiTCP with AmiSSL 6.1.",
+            "New: login with a password or a key; new host keys are asked about, changed ones refused.",
+            "New: tabs, each its own connection.",
+            "New: Connect window with the last ten connections, and fields for host, user, port, key and a command to run.",
+            "New: connect bar at the top of the window for quick connections (NOCONNECTBAR hides it).",
+            "New: session icons: Save as icon makes an icon that connects again.",
+            "New: scrollback with the wheel, keys and a scrollbar (NOSCROLLBAR).",
+            "New: copy and paste; the right mouse button never pastes.",
+            "New: links under the mouse open in the browser with a click.",
+            "New: status line with the scroll position and the terminal size.",
+            "New: zoom through the built-in fonts, and a fullscreen mode on a screen of its own.",
+            "New: installed fixed-width Amiga fonts (Terminal > Font..., or FONT=xen.font/8); missing characters are drawn or scaled to fit.",
+            "New: Chinese, Japanese, Korean and emoji with the optional Unifont files.",
+            "New: the wheel sends cursor keys or Page Up/Down in full-screen programs such as irssi (WHEEL=PAGE).",
+            "New: asks before closing live connections (NOCONFIRM turns it off).",
+            "New: splash window at start (NOSPLASH turns it off).",
+            "New: AmigaGuide manual.",
+            "New: DEBUG prints what is going on in the Shell it was started from.",
+            "New: a clear message when the TCP/IP stack or AmiSSL is missing or too old.",
+            "Fix: fast output such as \"yes\" no longer freezes or crashes the window, and Ctrl-C stops it quickly.",
+            "Fix: text no longer goes missing or gets wrong colours after making the window narrower and wider again.",
+            "Fix: connecting from the connect bar no longer ends other sessions that run a command such as screen -dr."
+         ],
+         "date" : "2026-12-24",
+         "version" : "0.1"
+      }
+   ],
+   "version" : "0.2.1"
+}
